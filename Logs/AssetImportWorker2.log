@@ -15455,3 +15455,137 @@ Memory consumption went from 197.5 MB to 194.0 MB.
 Total: 15.333300 ms (FindLiveObjects: 2.300400 ms CreateObjectMapping: 1.054200 ms MarkObjects: 9.023900 ms  DeleteObjects: 2.952800 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 1460.143149 seconds.
+  path: Assets/scripts/WorldStates.cs
+  artifactKey: Guid(a46138a7a1f86464e9e6293531c0ce5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/scripts/WorldStates.cs using Guid(a46138a7a1f86464e9e6293531c0ce5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0e338d84f2301893fa154a813878ab1b') in 0.0857252 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/scripts/GAction.cs
+  artifactKey: Guid(fbdde902a91c4954c835253366e5a1e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/scripts/GAction.cs using Guid(fbdde902a91c4954c835253366e5a1e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e7d81528f4461f61d0cb02b718027a4f') in 0.0125433 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.28 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6635 unused Assets / (4.5 MB). Loaded Objects now: 7527.
+Memory consumption went from 179.1 MB to 174.5 MB.
+Total: 9.817800 ms (FindLiveObjects: 0.842700 ms CreateObjectMapping: 1.007700 ms MarkObjects: 5.464100 ms  DeleteObjects: 2.501400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.312134 seconds.
+  path: Assets/scripts/GPlanner.cs
+  artifactKey: Guid(ad5318142d022014eae0c0dc9e4e657c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/scripts/GPlanner.cs using Guid(ad5318142d022014eae0c0dc9e4e657c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bfc5b5c0a614de7d746ca3a69a96e78d') in 0.0007624 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.551469 seconds.
+  path: Assets/scripts/GPlanner.cs
+  artifactKey: Guid(ad5318142d022014eae0c0dc9e4e657c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/scripts/GPlanner.cs using Guid(ad5318142d022014eae0c0dc9e4e657c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5f603883418a69551e6eb8e2ff1234ec') in 0.0122233 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 5.77 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6635 unused Assets / (4.8 MB). Loaded Objects now: 7527.
+Memory consumption went from 179.1 MB to 174.2 MB.
+Total: 14.593100 ms (FindLiveObjects: 1.210400 ms CreateObjectMapping: 0.951500 ms MarkObjects: 8.366600 ms  DeleteObjects: 4.062700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 329.925439 seconds.
+  path: Assets/scripts/GPlanner.cs
+  artifactKey: Guid(ad5318142d022014eae0c0dc9e4e657c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/scripts/GPlanner.cs using Guid(ad5318142d022014eae0c0dc9e4e657c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '95d68cdbc94a8246fa1bf611a7e00466') in 0.0419669 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 6.66 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6635 unused Assets / (3.0 MB). Loaded Objects now: 7527.
+Memory consumption went from 179.1 MB to 176.0 MB.
+Total: 11.978900 ms (FindLiveObjects: 1.167900 ms CreateObjectMapping: 0.899600 ms MarkObjects: 6.783100 ms  DeleteObjects: 3.126400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 141.312464 seconds.
+  path: Assets/scripts/GPlanner.cs
+  artifactKey: Guid(ad5318142d022014eae0c0dc9e4e657c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/scripts/GPlanner.cs using Guid(ad5318142d022014eae0c0dc9e4e657c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b2b9ce5ec086bc4cf69b41a4118e9776') in 0.0153842 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.696 seconds
+Refreshing native plugins compatible for Editor in 2.79 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.709 seconds
+Domain Reload Profiling: 1405ms
+	BeginReloadAssembly (199ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (43ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (29ms)
+	LoadAllAssembliesAndSetupDomain (423ms)
+		LoadAssemblies (347ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (171ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (148ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (710ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (566ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (128ms)
+			ProcessInitializeOnLoadAttributes (352ms)
+			ProcessInitializeOnLoadMethodAttributes (72ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 3.58 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6646 unused Assets / (4.5 MB). Loaded Objects now: 7530.
+Memory consumption went from 179.0 MB to 174.4 MB.
+Total: 8.477900 ms (FindLiveObjects: 0.643600 ms CreateObjectMapping: 0.603100 ms MarkObjects: 5.003400 ms  DeleteObjects: 2.226600 ms)
+
+Prepare: number of updated asset objects reloaded= 0

@@ -15445,3 +15445,13 @@ Memory consumption went from 194.7 MB to 190.4 MB.
 Total: 7.657200 ms (FindLiveObjects: 0.620900 ms CreateObjectMapping: 0.592100 ms MarkObjects: 4.334400 ms  DeleteObjects: 2.108900 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 6.54 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6634 unused Assets / (3.4 MB). Loaded Objects now: 7526.
+Memory consumption went from 197.5 MB to 194.0 MB.
+Total: 15.333300 ms (FindLiveObjects: 2.300400 ms CreateObjectMapping: 1.054200 ms MarkObjects: 9.023900 ms  DeleteObjects: 2.952800 ms)
+
+Prepare: number of updated asset objects reloaded= 0

@@ -15,47 +15,46 @@ public class WorldStates
 
     public Dictionary<string, int> states;
 
-    public WorldStates() { states = new Dictionary<string, int>(); }
+    public WorldStates()
+    {
 
-    public bool HasState(string key) { return states.ContainsKey(key); }
+        states = new Dictionary<string, int>();
+    }
 
-    void AddState(string key, int value) { states.Add(key, value); }
+    bool HasState(string key) => states.ContainsKey(key);
+
+    void AddState(string key, int value)
+    {
+
+        states.Add(key, value);
+    }
+
+    void RemoveState(string key)
+    {
+
+        if (HasState(key)) states.Remove(key);
+    }
 
     public void ModifyState(string key, int value)
     {
 
-        if (states.ContainsKey(key))
+        if (HasState(key))
         {
 
             states[key] += value;
-
-            if (states[key] <= 0)
-            {
-
-                RemoveState(key);
-            }
-            else
-            {
-
-                states.Add(key, value);
-            }
+            if (states[key] <= 0) RemoveState(key);
         }
-    }
-
-    public void RemoveState(string key)
-    {
-
-        if (states.ContainsKey(key))
+        else
         {
 
-            states.Remove(key);
+            AddState(key, value);
         }
     }
 
-    public void SetState(string key, int value)
+    void SetState(string key, int value)
     {
 
-        if (states.ContainsKey(key))
+        if (HasState(key))
         {
 
             states[key] = value;
@@ -63,13 +62,9 @@ public class WorldStates
         else
         {
 
-            states.Add(key, value);
+            AddState(key, value);
         }
     }
 
-    public Dictionary<string, int> GetStates()
-    {
-
-        return states;
-    }
+    public Dictionary<string, int> GetStates() => states;
 }

@@ -2301,6 +2301,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 789e8aa16d3c9cb4bb454a5063803ff4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GetPatient
+  actionName: GetPatient
+  cost: 1
+  target: {fileID: 0}
+  targetTag: 
+  duration: 0
+  preConditions:
+  - key: Waiting
+    value: 0
+  afterEffects:
+  - key: Freecubicle
+    value: 0
+  agent: {fileID: 0}
+  running: 0
 --- !u!114 &1200591872
 MonoBehaviour:
   m_ObjectHideFlags: 0

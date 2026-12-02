@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 28
-  productGUID: 216000fdac84f3944aaddc97f41a7941
+  productGUID: 72186c36f5d2a0d49a08603f0e70bf54
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: goal exercicio
+  productName: Goal Driven Behavior
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -850,14 +850,14 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: goal exercicio
+  metroPackageName: Goal Driven Behavior
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: goal exercicio
+  metroApplicationDescription: Goal Driven Behavior
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -928,11 +928,11 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: 66a50f73-14f5-40e1-bcd0-86a5192c8dc2
+  cloudProjectId: c13f439b-a40c-4bd5-8eb0-f437ee1b7356
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: goal exercicio
-  organizationId: irina_moreira
+  projectName: Goal Driven Behavior
+  organizationId: ofella
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
